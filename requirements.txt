@@ -1,0 +1,25 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+
+# LLM & Agents
+langchain==0.1.0
+langchain-openai==0.0.5
+langchain-community==0.0.10
+openai==1.12.0
+
+# Audio Processing
+librosa==0.10.0
+numpy==1.24.3
+scipy==1.11.4
+soundfile==0.12.1
+
+# Async & Performance
+aiofiles==23.2.1
+
+# Environment
+python-dotenv==1.0.0
+
+# Monitoring
+pydantic[email]==2.5.0
